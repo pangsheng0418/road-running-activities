@@ -409,9 +409,7 @@
       display: block;
       width: 100%;
       height: auto;
-      transition: transform 0.3s ease;
     }
-    .poster-img-wrap:hover img { transform: scale(1.02); }
     .zoom-hint {
       position: absolute;
       bottom: 12px;
@@ -580,9 +578,7 @@
       height: 100%;
       object-fit: cover;
       object-position: center;
-      transition: transform 0.35s ease;
     }
-    .spot-photo-wrap:hover img { transform: scale(1.05); }
     .spot-photo-badge {
       position: absolute;
       bottom: 10px;
@@ -893,7 +889,7 @@
       <ul class="nav-links">
         <li><a href="#highlights">活動亮點</a></li>
         <li><a href="#route">路線與高度</a></li>
-        <li><a href="#spots">16 大景點</a></li>
+        <li><a href="#spots">24 處實景</a></li>
         <li><a href="#schedule">補給與賽程</a></li>
         <li><a href="#notice">參賽須知</a></li>
       </ul>
@@ -1067,64 +1063,88 @@
     </div>
   </section>
 
-  <!-- 16 Spots -->
+  <!-- 24 Spots -->
   <section id="spots">
     <div class="container">
       <div class="section-header">
-        <span class="section-kicker">16 SCENIC HIGHLIGHTS</span>
-        <h2 class="section-title">沿途 16 大經典景點實景與故事</h2>
-        <p class="section-sub">切換北段、中段、後段，點擊任一景點照片即可放大欣賞高畫質實景，搶先預習 50 公里高雄山海之旅。</p>
+        <span class="section-kicker">24 SCENIC & AERIAL HIGHLIGHTS</span>
+        <h2 class="section-title">沿途 24 處經典景點實景與空照</h2>
+        <p class="section-sub">切換北段、中段、後段，搶先飽覽半屏山步道、柴山盤榕奉茶、高雄綠之丘空中花園與綠園道空照等豐富沿途風景。</p>
       </div>
 
       <div class="tabs" role="tablist">
-        <button class="tab-btn active" data-filter="all" type="button">全部景點 (16)</button>
-        <button class="tab-btn" data-filter="north" type="button">🏔️ 北段 0–12K｜山岳與蓮潭 (4)</button>
-        <button class="tab-btn" data-filter="mid" type="button">⚓ 中段 12–35K｜柴山與港灣 (7)</button>
-        <button class="tab-btn" data-filter="south" type="button">🌿 後段 35–50K｜城市與綠園道 (5)</button>
+        <button class="tab-btn active" data-filter="all" type="button">全部實景 (24)</button>
+        <button class="tab-btn" data-filter="north" type="button">🏔️ 北段 0–12K｜山岳與蓮潭 (6)</button>
+        <button class="tab-btn" data-filter="mid" type="button">⚓ 中段 12–35K｜柴山與港灣 (11)</button>
+        <button class="tab-btn" data-filter="south" type="button">🌿 後段 35–50K｜車站綠廊與愛河 (7)</button>
       </div>
 
       <div class="spots-grid" id="spotsGrid">
-        <!-- North -->
+        <!-- North (6) -->
         <article class="spot-card" data-seg="north">
           <div class="spot-photo-wrap" data-caption="高雄物產館（起終點／CP1）｜紅瓦白牆宮廷式建築">
             <img src="./video_assets/photos/01_kaohsiung_products.jpg" alt="高雄物產館實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-north">北段</span><span class="spot-km">0K / CP1 / 50K</span></div>
-            <h3 class="spot-name">高雄物產館（起終點）</h3>
+            <h3 class="spot-name">高雄物產館（起終點／CP1）</h3>
             <p class="spot-desc">矗立於蓮池潭畔的紅瓦白牆宮廷式建築，集結大高雄農漁特產故事，擔任本次賽事起終點與 CP1 補給站。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="north">
-          <div class="spot-photo-wrap" data-caption="半屏山與半屏湖濕地｜約 5.2K・海拔 162m">
-            <img src="./video_assets/photos/02_banpingshan.jpg" alt="半屏山實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+          <div class="spot-photo-wrap" data-caption="半屏山自然步道｜林蔭木棧道與珊瑚礁山徑">
+            <img src="./video_assets/photos/17_banping_trail.jpg" alt="半屏山自然步道木棧道實景" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-north">北段</span><span class="spot-km">約 5.2K・162m</span></div>
-            <h3 class="spot-name">半屏山與半屏湖濕地</h3>
-            <p class="spot-desc">橫跨左營與楠梓的單斜面山，1997 年封山復育後轉型為國家自然公園一員，東南麓半屏湖濕地是重要候鳥生態廊道。</p>
+            <h3 class="spot-name">半屏山自然步道</h3>
+            <p class="spot-desc">起跑暖身即踏入綠意盎然的半屏山林蔭木棧道，體驗早期採礦封山復育後的自然生機與開闊稜線視野。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="north">
-          <div class="spot-photo-wrap" data-caption="蓮池潭龍虎塔與春秋閣｜約 8K">
+          <div class="spot-photo-wrap" data-caption="半屏山空拍全景與半屏湖濕地">
+            <img src="./video_assets/photos/18_banping_aerial.jpg" alt="半屏山與半屏湖濕地空拍全景" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-north">北段</span><span class="spot-km">約 6K・空照</span></div>
+            <h3 class="spot-name">半屏山空照・半屏湖濕地</h3>
+            <p class="spot-desc">從高空俯瞰整座翠綠單斜面山與東南麓的半屏湖濕地，是北高雄極具代表性的候鳥與滯洪生態廊道。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="north">
+          <div class="spot-photo-wrap" data-caption="蓮池潭龍虎塔｜約 8K">
             <img src="./video_assets/photos/03_lotus_pond.jpg" alt="蓮池潭龍虎塔實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-north">北段</span><span class="spot-km">約 8K</span></div>
-            <h3 class="spot-name">蓮池潭（龍虎塔・春秋閣）</h3>
-            <p class="spot-desc">清領時期以「泮水荷香」名列鳳山八景，潭畔龍虎塔與春秋閣更曾獲 CNN 推薦為愛上高雄十大理由之一。</p>
+            <h3 class="spot-name">蓮池潭・龍虎塔</h3>
+            <p class="spot-desc">清領時期以「泮水荷香」名列鳳山八景，潭畔壯觀的龍虎塔更曾獲 CNN 推薦為愛上高雄十大理由之一。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="north">
-          <div class="spot-photo-wrap" data-caption="左營龜山步道｜約 10.2K・海拔 41m">
-            <img src="./video_assets/photos/04_guishan.jpg" alt="左營龜山實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+          <div class="spot-photo-wrap" data-caption="蓮池潭春秋閣｜經典水岸古建築">
+            <img src="./video_assets/photos/20_lotus_chunqiu.jpg" alt="蓮池潭春秋閣實景照片" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-north">北段</span><span class="spot-km">約 8.5K</span></div>
+            <h3 class="spot-name">蓮池潭・春秋閣</h3>
+            <p class="spot-desc">建於 1953 年的雙座宮殿式樓閣與九曲橋延伸入潭，晨跑經過蓮池潭環潭步道時湖光倒影格外迷人。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="north">
+          <div class="spot-photo-wrap" data-caption="左營龜山步道｜綠蔭木棧道與舊城遺跡">
+            <img src="./video_assets/photos/22_guishan_trail.jpg" alt="左營龜山步道木棧道實景" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-north">北段</span><span class="spot-km">約 10.2K・41m</span></div>
@@ -1133,59 +1153,107 @@
           </div>
         </article>
 
-        <!-- Mid -->
+        <!-- Mid (11) -->
         <article class="spot-card" data-seg="mid">
           <div class="spot-photo-wrap" data-caption="美術館・輕軌龍貓隧道｜約 15K">
             <img src="./video_assets/photos/05_totoro_tunnel.jpg" alt="高雄輕軌龍貓隧道實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 15K</span></div>
             <h3 class="spot-name">美術館・輕軌龍貓隧道</h3>
-            <p class="spot-desc">輕軌內惟藝術中心站至美術館站間約 500 公尺路段，小葉欖仁夾道成蔭形成童話般的綠色樹洞與白色漣漪月台。</p>
+            <p class="spot-desc">輕軌內惟藝術中心站至美術館站間約 500 公尺路段，小葉欖仁夾道成蔭形成童話般的綠色樹洞。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="mid">
-          <div class="spot-photo-wrap" data-caption="壽山國家自然公園・柴山盤榕｜約 19.7K・最高點 305m">
-            <img src="./video_assets/photos/06_chaishan.jpg" alt="柴山登山木棧道與珊瑚礁岩壁實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+          <div class="spot-photo-wrap" data-caption="輕軌美術館站・純白漣漪月台">
+            <img src="./video_assets/photos/23_lrt_museum.jpg" alt="高雄輕軌美術館站白色漣漪月台" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 15.5K</span></div>
+            <h3 class="spot-name">輕軌美術館站・白色漣漪月台</h3>
+            <p class="spot-desc">以「以站就樹」理念設計的純白波浪狀月台與綠地共生，提醒跑友經過輕軌周邊務必禮讓列車通行。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="mid">
+          <div class="spot-photo-wrap" data-caption="柴山珊瑚礁木棧道｜壽山國家自然公園">
+            <img src="./video_assets/photos/06_chaishan.jpg" alt="柴山珊瑚礁岩壁與登山木棧道實景" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 18K</span></div>
+            <h3 class="spot-name">柴山珊瑚礁木棧道</h3>
+            <p class="spot-desc">台灣第一座國家自然公園核心，由地殼隆升形成的獨特珊瑚礁石灰岩壁與蜿蜒木棧道交織，步步皆風景。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="mid">
+          <div class="spot-photo-wrap" data-caption="柴山林蔭登山步道｜北好漢坡沿線">
+            <img src="./video_assets/photos/26_chaishan_boardwalk.jpg" alt="柴山林蔭木棧道實景" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 19K</span></div>
+            <h3 class="spot-name">柴山林蔭登山步道</h3>
+            <p class="spot-desc">茂密樹冠遮蔭的柴山登山木棧道，沿途芬多精滿滿，享受涼爽爬升節奏（請留意不手持塑膠袋防獼猴）。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="mid">
+          <div class="spot-photo-wrap" data-caption="柴山盤榕奉茶站｜約 19.7K・全線最高點 305m">
+            <img src="./video_assets/photos/24_chaishan_panrong_tea.jpg" alt="柴山盤榕奉茶站實景照片" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 19.7K・305m</span></div>
-            <h3 class="spot-name">壽山國家自然公園・柴山盤榕</h3>
-            <p class="spot-desc">台灣第一座國家自然公園核心，擁有珊瑚礁石灰岩地形、台灣獼猴族群與木棧道林蔭，是本賽事最高點。</p>
+            <h3 class="spot-name">柴山盤榕・經典奉茶站</h3>
+            <p class="spot-desc">本賽事最高點（海拔 305 公尺）！熱心山友志工每日揹水上山熬煮麥茶、養生茶，是高雄最具人情味的登山文化。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="mid">
           <div class="spot-photo-wrap" data-caption="壽山 LOVE 情人觀景台（CP2）｜約 24.1K・關門 11:30">
             <img src="./video_assets/photos/07_love_lookout.jpg" alt="壽山忠烈祠 LOVE 情人觀景台實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 24.1K・CP2</span></div>
-            <h3 class="spot-name">壽山 LOVE 情人觀景台</h3>
-            <p class="spot-desc">位於忠烈祠旁，設有 32 種語言愛之宣言飾板，居高臨下將高雄港、85 大樓與旗津海景盡收眼底，同時為 CP2 補給站。</p>
+            <h3 class="spot-name">壽山 LOVE 情人觀景台（CP2）</h3>
+            <p class="spot-desc">位於忠烈祠旁，居高臨下將高雄港、85 大樓與旗津海景盡收眼底，同時為 CP2 能量補給與簡易醫護站。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="mid">
-          <div class="spot-photo-wrap" data-caption="中山大學與西子灣｜約 29K">
+          <div class="spot-photo-wrap" data-caption="中山大學與西子灣｜大船入港海景">
             <img src="./video_assets/photos/08_sizihwan.jpg" alt="西子灣大船入港實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 29K</span></div>
-            <h3 class="spot-name">中山大學與西子灣</h3>
-            <p class="spot-desc">緊鄰壽山與台灣海峽，近距離感受大船入港的磅礡氣勢，串聯打狗英國領事館官邸、哨船頭公園與渡船頭海景。</p>
+            <h3 class="spot-name">中山大學・西子灣大船入港</h3>
+            <p class="spot-desc">下壽山即刻擁抱台灣海峽，近距離欣賞大型郵輪與貨輪駛入高雄港的磅礡氣勢。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="mid">
+          <div class="spot-photo-wrap" data-caption="西子灣海堤夕照風光">
+            <img src="./video_assets/photos/28_sizihwan_sunset.jpg" alt="西子灣海堤與海景實景" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 29.5K</span></div>
+            <h3 class="spot-name">西子灣海堤・哨船頭公園</h3>
+            <p class="spot-desc">串聯打狗英國領事館官邸、西子灣防波堤與鼓山渡船頭，吹著海風暢快轉入港區平路。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="mid">
           <div class="spot-photo-wrap" data-caption="駁二藝術特區・大港橋｜約 31.5K">
             <img src="./video_assets/photos/09_dagang_bridge.jpg" alt="高雄大港橋實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 31.5K</span></div>
@@ -1195,85 +1263,109 @@
         </article>
 
         <article class="spot-card" data-seg="mid">
-          <div class="spot-photo-wrap" data-caption="高雄流行音樂中心（愛河灣）｜約 32.5K">
-            <img src="./video_assets/photos/10_kpmc.jpg" alt="高雄流行音樂中心實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+          <div class="spot-photo-wrap" data-caption="愛河灣空照・高雄流行音樂中心｜約 32.5K">
+            <img src="./video_assets/photos/31_love_river_bay_aerial.jpg" alt="愛河灣與高雄流行音樂中心空照" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
-            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 32.5K</span></div>
-            <h3 class="spot-name">高雄流行音樂中心（愛河灣）</h3>
-            <p class="spot-desc">以海浪高低塔、珊瑚礁群、鯨魚堤岸與 735 公尺海豚步道等海洋元素打造的南台灣音樂文化地標。</p>
+            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 32.5K・空照</span></div>
+            <h3 class="spot-name">愛河灣・高雄流行音樂中心</h3>
+            <p class="spot-desc">以海浪高低塔、珊瑚礁群與鯨魚堤岸打造南台灣海洋音樂地標，從空照視角一覽愛河灣壯麗港景。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="mid">
-          <div class="spot-photo-wrap" data-caption="高雄港旅運中心・高雄展覽館｜約 34K">
-            <img src="./video_assets/photos/11_port_terminal.jpg" alt="高雄港旅運中心實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+          <div class="spot-photo-wrap" data-caption="高雄港旅運中心・高雄展覽館空照｜約 34K">
+            <img src="./video_assets/photos/33_port_terminal_aerial.jpg" alt="高雄港旅運中心與郵輪空照" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
-            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 34K</span></div>
-            <h3 class="spot-name">高雄港旅運中心・高雄展覽館</h3>
-            <p class="spot-desc">銀白色巨輪與 3D 曲面帷幕宛如巨型鯨魚，可供 25 萬噸郵輪靠泊，展現高雄亞灣國際港都新風貌。</p>
+            <div class="spot-meta"><span class="spot-tag tag-mid">中段</span><span class="spot-km">約 34K・空照</span></div>
+            <h3 class="spot-name">高雄港旅運中心・展覽館</h3>
+            <p class="spot-desc">銀白色巨輪與 3D 曲面帷幕宛如巨型鯨魚，串聯高雄展覽館展現亞灣國際港都新風貌。</p>
           </div>
         </article>
 
-        <!-- South -->
+        <!-- South (7) -->
         <article class="spot-card" data-seg="south">
           <div class="spot-photo-wrap" data-caption="高雄 85 大樓・三多商圈｜約 35.5K">
             <img src="./video_assets/photos/12_85_sky_tower.jpg" alt="高雄 85 大樓實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">約 35.5K</span></div>
             <h3 class="spot-name">高雄 85 大樓・三多商圈</h3>
-            <p class="spot-desc">樓高約 300 公尺的雙塔與中央高樓輪廓，是港都最具代表性的城市天際線，象徵正式轉入市區平緩返程。</p>
+            <p class="spot-desc">樓高約 300 公尺的雙塔與中央高樓輪廓，是港都最具代表性的城市天際線，正式轉入市區平緩返程。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="south">
           <div class="spot-photo-wrap" data-caption="中央公園・飛揚大棚頂｜約 37K">
             <img src="./video_assets/photos/13_central_park.jpg" alt="高雄中央公園捷運站飛揚大棚頂實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">約 37K</span></div>
-            <h3 class="spot-name">中央公園</h3>
-            <p class="spot-desc">佔地 12.7 公頃的市中心綠肺，結合人工湖、城市光廊與建築大師理查羅傑斯操刀的白色「飛揚」捷運站大棚頂。</p>
+            <h3 class="spot-name">中央公園・飛揚大棚頂</h3>
+            <p class="spot-desc">佔地 12.7 公頃的市中心綠肺，結合人工湖、城市光廊與建築大師操刀的白色「飛揚」捷運站大棚頂。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="south">
           <div class="spot-photo-wrap" data-caption="高雄車站・雲朵天棚｜約 38K">
             <img src="./video_assets/photos/14_kaohsiung_station.jpg" alt="高雄車站雲朵天棚實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">約 38K</span></div>
             <h3 class="spot-name">高雄車站・雲朵天棚</h3>
-            <p class="spot-desc">由荷蘭 Mecanoo 團隊設計純白「雲朵天棚」與空中花園「高雄綠之丘」，縫合鐵路地下化後的南北城市綠廊。</p>
+            <p class="spot-desc">荷蘭 Mecanoo 團隊設計純白「雲朵天棚」與下沉式成圓廣場，成為鐵路地下化後高雄嶄新的城市客廳。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="south">
+          <div class="spot-photo-wrap" data-caption="高雄車站上方公園・高雄綠之丘空中花園空照">
+            <img src="./video_assets/photos/35_ks_green_hill_aerial.jpg" alt="高雄車站上方高雄綠之丘空中花園空照圖" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">約 38.2K・空照</span></div>
+            <h3 class="spot-name">高雄車站上方・高雄綠之丘</h3>
+            <p class="spot-desc">面積達 35,000 平方米的空中花園公園覆蓋於雲朵天棚上方，高空俯瞰宛如縫合南北高雄的翠綠絲帶。</p>
+          </div>
+        </article>
+
+        <article class="spot-card" data-seg="south">
+          <div class="spot-photo-wrap" data-caption="高雄鐵路地下化綠園道空照｜長達 15.37 公里都市綠帶">
+            <img src="./video_assets/photos/36_ks_greenway_aerial.jpg" alt="高雄鐵路地下化綠園道高空空照圖" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">38K–42K・空照</span></div>
+            <h3 class="spot-name">高雄鐵路地下化綠園道</h3>
+            <p class="spot-desc">昔日鐵道蛻變為寬闊平緩的都市綠廊，串聯高雄車站、三塊厝與愛河水岸，提供跑者最舒適的返程跑道。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="south">
           <div class="spot-photo-wrap" data-caption="三塊厝火車站（CP3）｜約 37.9–39K・關門 14:00">
             <img src="./video_assets/photos/15_sankuaicuo.jpg" alt="三塊厝火車站實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
             <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">約 37.9–39K・CP3</span></div>
             <h3 class="spot-name">三塊厝火車站（CP3 補給站）</h3>
-            <p class="spot-desc">沿鐵路地下化綠園道抵達懷舊木造三塊厝火車站，此處為最後一座 CP3 補給站（14:00 關門），補足能量迎接最後衝刺。</p>
+            <p class="spot-desc">沿綠園道抵達懷舊木造三塊厝火車站，此處為最後一座 CP3 補給站（14:00 關門），補足能量迎接最後衝刺。</p>
           </div>
         </article>
 
         <article class="spot-card" data-seg="south">
-          <div class="spot-photo-wrap" data-caption="愛河之心 → 漢神巨蛋 → 高雄物產館終點｜43K–50K">
-            <img src="./video_assets/photos/16_heart_of_love_river.jpg" alt="愛河之心實景照片" loading="lazy" decoding="async" />
-            <span class="spot-photo-badge">🔍 放大實景</span>
+          <div class="spot-photo-wrap" data-caption="愛河之心・河堤微笑公園 → 高雄物產館終點｜43K–50K">
+            <img src="./video_assets/photos/16_heart_of_love_river.jpg" alt="愛河之心空照實景照片" loading="lazy" decoding="async" />
+            <span class="spot-photo-badge">🔍 檢視大圖</span>
           </div>
           <div class="spot-body">
-            <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">約 43K–50K</span></div>
+            <div class="spot-meta"><span class="spot-tag tag-south">後段</span><span class="spot-km">43K–50K・空照</span></div>
             <h3 class="spot-name">愛河之心・河堤微笑公園</h3>
             <p class="spot-desc">以滯洪生態湖與如意橋串起浪漫水岸，後續經河堤公園、微笑公園與漢神巨蛋，一路平緩順暢返回高雄物產館終點！</p>
           </div>
